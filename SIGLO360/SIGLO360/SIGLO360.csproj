@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A1B2C3D4-0360-4A5B-9C6D-1E2F3A4B5C6D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SIGLO360</RootNamespace>
+    <AssemblyName>SIGLO360</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Contracts\IDataStore.cs" />
+    <Compile Include="Contracts\IEntity.cs" />
+    <Compile Include="Contracts\IRepository.cs" />
+    <Compile Include="Contracts\ISerialize.cs" />
+    <Compile Include="Contracts\IUnidOfWork.cs" />
+    <Compile Include="EstructurasDatos\Cola.cs" />
+    <Compile Include="EstructurasDatos\ColaPrioridad.cs" />
+    <Compile Include="EstructurasDatos\DoubleLinkedList.cs" />
+    <Compile Include="Domain\DetallePedido.cs" />
+    <Compile Include="Domain\Existencia.cs" />
+    <Compile Include="Domain\Lote.cs" />
+    <Compile Include="Domain\Estanteria.cs" />
+    <Compile Include="Domain\Pedido.cs" />
+    <Compile Include="Domain\Producto.cs" />
+    <Compile Include="Domain\Venta.cs" />
+    <Compile Include="Infraestructure\Repository.cs" />
+    <Compile Include="Infraestructure\RepositoryEstanteria.cs" />
+    <Compile Include="Infraestructure\ConsultaInventario.cs" />
+    <Compile Include="Infraestructure\RepositoryLote.cs" />
+    <Compile Include="Infraestructure\RepositoryPedido.cs" />
+    <Compile Include="Infraestructure\RepositoryProducto.cs" />
+    <Compile Include="Infraestructure\RepositoryVenta.cs" />
+    <Compile Include="Persistence\DataStore.cs" />
+    <Compile Include="Presentacion\FrmDespacho.Designer.cs">
+      <DependentUpon>FrmDespacho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmDespacho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmFactura.Designer.cs">
+      <DependentUpon>FrmFactura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmFactura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmEstanteria.Designer.cs">
+      <DependentUpon>FrmEstanteria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmEstanteria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmNuevoPedido.Designer.cs">
+      <DependentUpon>FrmNuevoPedido.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmNuevoPedido.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmPedidos.Designer.cs">
+      <DependentUpon>FrmPedidos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmPedidos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmPrincipal.Designer.cs">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmProducto.Designer.cs">
+      <DependentUpon>FrmProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmInventario.Designer.cs">
+      <DependentUpon>FrmInventario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmInventario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Presentacion\FrmVentas.Designer.cs">
+      <DependentUpon>FrmVentas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Presentacion\FrmVentas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tools\CalculadoraDomicilio.cs" />
+    <Compile Include="Tools\CalculoCapacidad.cs" />
+    <Compile Include="Tools\Configuracion.cs" />
+    <Compile Include="Tools\Factura.cs" />
+    <Compile Include="Tools\Sesion.cs" />
+    <Compile Include="Tools\Tool.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\Resources.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <EmbeddedResource Include="Resources\agregar.png">
+      <LogicalName>SIGLO360.Resources.agregar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\anterior.png">
+      <LogicalName>SIGLO360.Resources.anterior.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\buscar.png">
+      <LogicalName>SIGLO360.Resources.buscar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\calcular.png">
+      <LogicalName>SIGLO360.Resources.calcular.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\cancelar.png">
+      <LogicalName>SIGLO360.Resources.cancelar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\cerrar.png">
+      <LogicalName>SIGLO360.Resources.cerrar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\despachar.png">
+      <LogicalName>SIGLO360.Resources.despachar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\despachar32.png">
+      <LogicalName>SIGLO360.Resources.despachar32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\login32.png">
+      <LogicalName>SIGLO360.Resources.login32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\eliminar.png">
+      <LogicalName>SIGLO360.Resources.eliminar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\entregado.png">
+      <LogicalName>SIGLO360.Resources.entregado.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\estanterias32.png">
+      <LogicalName>SIGLO360.Resources.estanterias32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\guardar.png">
+      <LogicalName>SIGLO360.Resources.guardar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\modificar.png">
+      <LogicalName>SIGLO360.Resources.modificar.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\nuevo.png">
+      <LogicalName>SIGLO360.Resources.nuevo.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\pedidos32.png">
+      <LogicalName>SIGLO360.Resources.pedidos32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\primero.png">
+      <LogicalName>SIGLO360.Resources.primero.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\productos32.png">
+      <LogicalName>SIGLO360.Resources.productos32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\salir.png">
+      <LogicalName>SIGLO360.Resources.salir.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\salir32.png">
+      <LogicalName>SIGLO360.Resources.salir32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\siguiente.png">
+      <LogicalName>SIGLO360.Resources.siguiente.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\ultimo.png">
+      <LogicalName>SIGLO360.Resources.ultimo.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\inventario32.png">
+      <LogicalName>SIGLO360.Resources.inventario32.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\ventas.png">
+      <LogicalName>SIGLO360.Resources.ventas.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\ventas32.png">
+      <LogicalName>SIGLO360.Resources.ventas32.png</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

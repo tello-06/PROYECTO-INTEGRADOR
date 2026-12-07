@@ -1,0 +1,5 @@
+﻿E01;Nevera vertical N1;Refrigerados;60;50;30;4
+E02;Góndola G1;Despensa;100;40;30;4
+E03;Rack de bebidas B1;Bebidas;60;40;35;3
+E04;Estante de aseo A1;Aseo;60;40;30;3
+E05;Vitrina de panadería V1;Panadería;60;40;30;2

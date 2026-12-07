@@ -1,0 +1,4 @@
+﻿FV-PD0001;PD0001;2026-11-30 09:00:00;Ana Torres;Domicilio;5;23000;0;;4.2;-
+FV-PD0002;PD0002;2026-12-01 15:00:00;Restaurante El Buen Sabor;Domicilio;12;74000;0;;13.6;-
+FV-PD0003;PD0003;2026-12-02 10:00:00;Carlos Ramírez;Domicilio;10;33200;0;;9.6;-
+FV-PD0005;PD0005;2026-12-05 09:00:00;María Gómez;Domicilio;5;24400;0;;6.5;-
